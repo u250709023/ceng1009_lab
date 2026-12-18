@@ -82,6 +82,10 @@
 #             destination.write(line)
 # outfile = open('tidy.txt', 'w')
 # remove_blank_lines(infile, outfile)
+# outfile.close()
+# check = open("tidy.txt", "r")
+# print(check.read())
+# check.close()
 
 # #Exercise 8
 # infile = open("values.txt", "r")
